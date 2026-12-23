@@ -1,57 +1,9 @@
-```text
- ____  _____ _   _  ___ _____ ____  _____ ____    _    __  __ _____
-|  _ \| ____| \ | |/ _ \_   _|  _ \| ____|  _ \  / \  |  \/  | ____|
-| | | |  _| |  \| | | | || | | |_) |  _| | | | |/ _ \ | |\/| |  _|
-| |_| | |___| |\  | |_| || | |  _ <| |___| |_| / ___ \| |  | | |___
-|____/|_____|_| \_|\___/ |_| |_| \_\_____|____/_/   \_\_|  |_|_____|
-```
+<a href="https://github.com/DENOTREDAME"><img src="assets/hero.png" width="100%" alt="DENOTREDAME: Your Postgres got a guy. Kigali-made, production-hardened, always awake. DBA in banking, Kigali, Rwanda, aka Night_Knight."></a>
 
-```console
-$ whoami
-denotredame  ·  postgres dba  ·  kigali, rwanda  ·  a.k.a. night_knight
+<a href="https://github.com/DENOTREDAME/PgWatchDog"><img src="assets/pgwatchdog.png" width="100%" alt="PgWatchdog: a guard dog for PostgreSQL. 18 of 18 planted security holes caught on a weak PostgreSQL 16. House check with 20 rules in Rust, cloud kennel on always-free AWS, next: the dog that never sleeps. Click to star the repo."></a>
 
-$ cat about.txt
-I keep production PostgreSQL alive in banking: failover clusters, backups
-and restores, replication, and the 3 a.m. questions nobody else wants.
-Off the clock I build tools that guard databases. I see myself as an
-artist who happens to write code.
-```
+<img src="assets/roadmap.png" width="100%" alt="Roadmap, 2027: 3 January the dog barks to your phone, 17 January teeth armed in the lab, 24 January v1.0 goes open source.">
 
-```sql
-postgres=# SELECT area, tools FROM stack;
-    area    |                         tools
-------------+----------------------------------------------------------
- databases  | PostgreSQL, EDB EFM, Barman, PgBouncer, HAProxy, MongoDB
- also run   | MSSQL, Oracle
- platforms  | Red Hat Enterprise Linux, OpenShift
- code       | Rust (Tokio, Ratatui), Python, Bash
- cloud      | AWS Lambda, DynamoDB, SAM
-(5 rows)
-```
+<img src="assets/stack.png" width="100%" alt="Daily stack: PostgreSQL, EDB Failover Manager, Barman, PgBouncer; Red Hat Enterprise Linux, OpenShift; Rust, Python, Bash; AWS Lambda, DynamoDB, SAM. Levelling up: RHCSA and cryptography.">
 
-```console
-$ pgwdog status
-┌─ PgWatchdog v0.1 ── guard post ──────────────────────────── ● CALM ─┐
-│ A guard dog for PostgreSQL. It checks every door, learns who        │
-│ belongs, and wakes the right phone when a stranger walks in.        │
-│                                                                     │
-│ [ OK ] house check · 20 rules · Rust                                │
-│ [ OK ] kennel · Lambda + DynamoDB                                   │
-│ [ .. ] daemon · learns its pack                                     │
-│ [ .. ] teeth · bites only when armed                                │
-└─────────────────────────────────────────────────────────────────────┘
-```
-**→ [github.com/DENOTREDAME/PgWatchDog](https://github.com/DENOTREDAME/PgWatchDog)**
-
-```console
-$ systemctl list-units --type=learning
-UNIT                     ACTIVE    DESCRIPTION
-rhcsa.service            running   Red Hat Certified System Administrator
-cryptography.service     running   cryptography, from first principles
-iac.service              running   cloud infrastructure as code
-
-$ ls ~/beyond-the-terminal
-scouting/   world-jamboree-japan/   english/   français/   art/
-
-denotredame@kigali:~$ █
-```
+<a href="https://github.com/DENOTREDAME"><img src="assets/contact.png" width="100%" alt="Want a guard dog on your Postgres? Let's talk, in English or français."></a>
