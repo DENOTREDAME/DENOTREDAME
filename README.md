@@ -1,34 +1,57 @@
-# Hi, I'm Hugues 👋
+```text
+ ____  _____ _   _  ___ _____ ____  _____ ____    _    __  __ _____
+|  _ \| ____| \ | |/ _ \_   _|  _ \| ____|  _ \  / \  |  \/  | ____|
+| | | |  _| |  \| | | | || | | |_) |  _| | | | |/ _ \ | |\/| |  _|
+| |_| | |___| |\  | |_| || | |  _ <| |___| |_| / ___ \| |  | | |___
+|____/|_____|_| \_|\___/ |_| |_| \_\_____|____/_/   \_\_|  |_|_____|
+```
 
-**PostgreSQL DBA in banking, based in Kigali, Rwanda.** I keep production databases alive: failover clusters, backups and restores, replication, and the 3 a.m. questions nobody else wants.
+```console
+$ whoami
+denotredame  ·  postgres dba  ·  kigali, rwanda  ·  a.k.a. night_knight
 
-Online I go by **Night_KNight**, the builder side of me.
+$ cat about.txt
+I keep production PostgreSQL alive in banking: failover clusters, backups
+and restores, replication, and the 3 a.m. questions nobody else wants.
+Off the clock I build tools that guard databases. I see myself as an
+artist who happens to write code.
+```
 
----
+```sql
+postgres=# SELECT area, tools FROM stack;
+    area    |                         tools
+------------+----------------------------------------------------------
+ databases  | PostgreSQL, EDB EFM, Barman, PgBouncer, HAProxy, MongoDB
+ also run   | MSSQL, Oracle
+ platforms  | Red Hat Enterprise Linux, OpenShift
+ code       | Rust (Tokio, Ratatui), Python, Bash
+ cloud      | AWS Lambda, DynamoDB, SAM
+(5 rows)
+```
 
-### 🐕 Building now: [PgWatchdog](https://github.com/DENOTREDAME/PgWatchDog)
+```console
+$ pgwdog status
+┌─ PgWatchdog v0.1 ── guard post ──────────────────────────── ● CALM ─┐
+│ A guard dog for PostgreSQL. It checks every door, learns who        │
+│ belongs, and wakes the right phone when a stranger walks in.        │
+│                                                                     │
+│ [ OK ] house check · 20 rules · Rust                                │
+│ [ OK ] kennel · Lambda + DynamoDB                                   │
+│ [ .. ] daemon · learns its pack                                     │
+│ [ .. ] teeth · bites only when armed                                │
+└─────────────────────────────────────────────────────────────────────┘
+```
+**→ [github.com/DENOTREDAME/PgWatchDog](https://github.com/DENOTREDAME/PgWatchDog)**
 
-A guard dog for PostgreSQL. It checks every door of the database, learns who belongs, and wakes the right phone when a stranger walks in. A small AWS kennel watches the dogs, so even a dog that gets killed raises the alarm.
+```console
+$ systemctl list-units --type=learning
+UNIT                     ACTIVE    DESCRIPTION
+rhcsa.service            running   Red Hat Certified System Administrator
+cryptography.service     running   cryptography, from first principles
+iac.service              running   cloud infrastructure as code
 
-- `pgwdog` house check: Rust, 20 read-only security rules, PostgreSQL 14–18
-- Cloud kennel: Lambda function URL + DynamoDB, built as code with AWS SAM
-- Next up: a daemon that never sleeps, learns its pack, and bites strangers only when you arm it
+$ ls ~/beyond-the-terminal
+scouting/   world-jamboree-japan/   english/   français/   art/
 
----
-
-### 🛠️ What I work with
-
-| Area | Tools |
-| --- | --- |
-| Databases | PostgreSQL, EDB Failover Manager, Barman, PgBouncer, HAProxy, MongoDB, MSSQL, Oracle |
-| Platforms | Red Hat Enterprise Linux, OpenShift |
-| Code | Rust (Tokio, Ratatui), Python, Bash |
-| Cloud | AWS (Lambda, DynamoDB, SAM) |
-
-### 📚 Learning
-
-Red Hat RHCSA · cryptography from first principles · cloud infrastructure as code
-
-### 🌍 Beyond the terminal
-
-Scout (World Scout Jamboree, Japan). I speak English and French. I see myself as an artist who happens to write code.
+denotredame@kigali:~$ █
+```
